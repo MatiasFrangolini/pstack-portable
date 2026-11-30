@@ -42,7 +42,7 @@ Use pstack-update, audit only, to compare this installation with upstream.
 Use pstack-mode with arena and swarm for this task.
 ```
 
-`pstack-mode` chooses optional procedures that fit the request. It does not activate `pstack-arena` or `pstack-swarm` unless you explicitly request the corresponding workflow. Requesting one does not enable the other. Each skill also enforces this gate in its own instructions. If your harness offers explicit-only discovery settings, enable them for those two skills as well; such host metadata is not required by the portable core.
+`pstack-mode` chooses optional procedures that fit the request. Ask for Arena or Swarm by name to enable that workflow. Both skills require explicit invocation in their instructions, through frontmatter on Claude Code and Antigravity, and through `agents/openai.yaml` on Codex.
 
 The other procedures can be called directly. Missing sibling skills are handled through the stated capability fallback; the collection has no mandatory dependency on an external review, testing, PR, or retrospective skill.
 
@@ -50,7 +50,7 @@ The other procedures can be called directly. Missing sibling skills are handled 
 
 All adapted skills preserve the active chat model and reasoning settings, discover available tools, respect the user's authorization, and distinguish verified results from assumptions. They do not select provider-specific models or start publication just because a workflow was invoked.
 
-Synchronized with the maintainer's installed adaptations on 2026-11-25. The installed review checkpoint records comparison through [upstream 41e4009](https://github.com/cursor/plugins/tree/41e400932eca14f289e7db717a70455256b6d388/pstack) (incorporating compatible updates from `aaeb0ea3` for `pstack-statechart`, `pstack-sharpen`, and `pstack-recall`); this publication verifies the released fingerprints against that evidence, without rerunning the upstream behavioral review. Per-skill metadata retains the original adaptation source and upstream update reference. Fresh installations use the updated public release baseline; private installation state and machine-specific policy are excluded.
+Reviewed against [upstream 0.15.49 at 8377190](https://github.com/cursor/plugins/tree/837719080ab799afe01f1ed142f0feb64a6302bf/pstack) on 2026-11-30. This update adds explicit invocation settings for Arena and Swarm in Claude Code and Antigravity. The upstream catalog contains the same 59 skills as the previous review. Fresh installations use the updated public release baseline, and each skill's source metadata identifies the commits used for its adaptation.
 
 | Upstream | Included skill | Main adaptation or limitation |
 | --- | --- | --- |
@@ -89,6 +89,7 @@ Some capabilities are portable but outside this collection's defaults. Others ne
 | no-comments | Intentionally omitted | A blanket comment-deletion workflow is not a default engineering policy here. |
 | reflect | Could be adapted separately | Retrospective policy edits and backlog publication require their own requested scope. |
 | reframe | Could be adapted separately | Optional terminology discovery for unfamiliar domains; kept out of default bundle until requested. |
+| Lean 4 proof charts in statechart | Deferred | Requires validation with upstream's pinned Lean and Lake toolchain. The bundled statechart workflow covers TLA+ with TLC and Pele. |
 | automate-me | Could be adapted separately | A personal mode needs authorized history and selection of conventions for that installation. |
 | technical-writing, tdd | Intentionally omitted | Writing standards and test-first behavior are task/repository decisions; this release avoids another universal policy. |
 | bro, in-your-own-words | Lightweight overlap | Explanation, prose cleanup, and direct prompting cover the useful capability. |
@@ -112,7 +113,7 @@ The core is plain `SKILL.md` instructions with supporting data. It assumes no ma
 
 Actual access to a browser, history, connectors, subagents, or filesystem writes depends on the host. Missing capabilities must be disclosed. Same-model review and sequential self-review do not reproduce a multi-model panel.
 
-This publication checks skill format, references, provenance, source-copy integrity, public-data boundaries, and the 23 reviewed release fingerprints against the distributed files. The new statechart helpers receive syntax checks; TLC execution, Pele rendering, and every workflow across every harness are not rerun for this publication. Earlier releases exercised NPX discovery, isolated project installation, selected workflows, and an updater no-op comparison; those are historical results, not fresh runs here. A genuinely new upstream update and its installation path need separate live evidence.
+For this update, validation covers the 24 skill folders, the Arena and Swarm invocation settings, and the 23 review fingerprints against the distributed files. These checks cover packaging and configuration. Earlier releases exercised NPX discovery, isolated project installation, selected workflows, and an updater no-op comparison.
 
 ## License
 

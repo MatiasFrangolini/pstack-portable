@@ -1,6 +1,7 @@
 ---
 name: pstack-arena
 description: "Compare concrete candidates for the same task and synthesize the best result. Use only when the user explicitly requests arena or pstack-arena."
+disable-model-invocation: true
 license: MIT
 metadata:
   upstream: https://github.com/cursor/plugins/tree/ccb5507cec1546dc88135c1139c811e6c59115ba/pstack/skills/arena

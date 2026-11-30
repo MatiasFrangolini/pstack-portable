@@ -1,6 +1,7 @@
 ---
 name: pstack-swarm
 description: "Coordinate bounded parallel coverage over independent slices using the active chat model. Use only when the user explicitly requests swarm or pstack-swarm."
+disable-model-invocation: true
 license: MIT
 metadata:
   upstream: https://github.com/cursor/plugins/tree/ccb5507cec1546dc88135c1139c811e6c59115ba/pstack/skills/swarm
