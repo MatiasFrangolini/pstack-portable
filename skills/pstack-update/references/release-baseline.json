@@ -177,9 +177,9 @@
       "localSkill": "pstack-mode",
       "upstreamPath": "pstack/skills/poteto-mode",
       "adaptedFromCommit": "4dd1d05818d19792e7cd6e818f1667f95f7e1dbe",
-      "reviewedThroughCommit": "837719080ab799afe01f1ed142f0feb64a6302bf",
-      "localFingerprint": "8f2f3f5a9c15dd556bc18233650dd7d69c682470eab01e1d6bd72d4b63417466",
-      "outcome": "unchanged-upstream"
+      "reviewedThroughCommit": "dc596cc050ee187d0a3d67360e764e4c8238f543",
+      "localFingerprint": "8fd9b03755d7c70821853972c49dac8b728e01e83c2c742689393e646f769776",
+      "outcome": "useful-compatible-update"
     },
     {
       "localSkill": "pstack-recall",

@@ -5,6 +5,7 @@ license: MIT
 metadata:
   upstream: https://github.com/cursor/plugins/tree/4dd1d05818d19792e7cd6e818f1667f95f7e1dbe/pstack/skills/poteto-mode
   upstream-commit: 4dd1d05818d19792e7cd6e818f1667f95f7e1dbe
+  upstream-update: https://github.com/cursor/plugins/blob/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack/skills/poteto-mode/playbooks/eval.md
   adaptation: portable-chat-inherited
 ---
 
@@ -46,6 +47,8 @@ The sibling skills below are optional helpers, not hidden prerequisites. Read th
 | Explanation or prose cleanup | pstack-teach, pstack-unslop |
 
 Existing architecture, design, review, test-audit, and PR skills remain valid. Reuse the applicable established workflow instead of stacking redundant procedures.
+
+To measure whether a skill or prompt change improves agent behavior, use the [evaluation guide](references/eval.md). Keep routine edits on the direct path.
 
 ## Arena and swarm require explicit opt-in
 
