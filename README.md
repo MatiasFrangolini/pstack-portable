@@ -88,7 +88,8 @@ Some capabilities are portable but outside this collection's defaults. Others ne
 | setup-pstack | Intentionally omitted | Per-role model/effort selection conflicts with inheriting the current chat settings. |
 | no-comments | Intentionally omitted | A blanket comment-deletion workflow is not a default engineering policy here. |
 | reflect | Could be adapted separately | Retrospective policy edits and backlog publication require their own requested scope. |
-| reframe | Could be adapted separately | Optional terminology discovery for unfamiliar domains; kept out of default bundle until requested. |
+| [no-prose](https://github.com/cursor/plugins/blob/dc596cc050ee187d0a3d67360e764e4c8238f543/pstack/skills/no-prose/SKILL.md) | Optional upstream skill | Audit agent-facing instructions and use evidence to decide which guidance to keep. |
+| [reframe](https://github.com/cursor/plugins/blob/dc596cc050ee187d0a3d67360e764e4c8238f543/pstack/skills/reframe/SKILL.md) | Optional upstream skill | Find established terminology, compare adjacent fields, and rewrite a brief. |
 | Lean 4 proof charts in statechart | Deferred | Requires validation with upstream's pinned Lean and Lake toolchain. The bundled statechart workflow covers TLA+ with TLC and Pele. |
 | automate-me | Could be adapted separately | A personal mode needs authorized history and selection of conventions for that installation. |
 | technical-writing, tdd | Intentionally omitted | Writing standards and test-first behavior are task/repository decisions; this release avoids another universal policy. |
